@@ -7,7 +7,7 @@
 
   <!-- Fonts and separate CSS file -->
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="homepage.css">
+  <link rel="stylesheet" href="homepage.css">
 </head>
 
 <body>
@@ -16,13 +16,13 @@
     <!-- Header: logo and navigation -->
     <header>
       <a href="index.html">
-        <img class="logo" src="images/logo.png" alt="CampCraft home">
+        <img class="logo" src="images/campcraft_logo.png" alt="CampCraft home">
       </a>
 
       <nav aria-label="Main navigation">
         <a href="index.html" aria-current="page">Home</a>
-        <a href="camping-essentials.html">Camping Essentials</a>
-        <a href="campsite-skills.html">Campsite Skills</a>
+        <a href="camping_essentials.html">Essentials</a>
+        <a href="skills.html">Skills</a>
       </nav>
     </header>
 
@@ -30,7 +30,7 @@
 
       <!-- Hero image, heading, and introduction -->
       <section class="hero">
-        <img src="images/hero.png" alt="Mountain view through an open tent">
+        <img src="images/hero_img.png" alt="Mountain view through an open tent">
 
         <h1>Your Adventure Starts Here</h1>
 
@@ -65,7 +65,7 @@
           </p>
         </div>
 
-        <img src="images/camping.png" alt="Two campers relaxing beside a lake">
+        <img src="images/camping_prgrph_img.png" alt="Two campers relaxing beside a lake">
       </section>
 
       <!-- Beginner guide cards -->
@@ -74,35 +74,27 @@
 
         <div class="guide-grid">
 
-          <div class="guide-card">
-            <a class="guide-link" href="camping-essentials.html">
-              <img
-                src="images/essentials.png"
-                alt="Backpack, boots, and camping supplies"
-              >
-              <h3>Camping Essentials</h3>
-            </a>
+          <a class="guide-card" href="camping_essentials.html" aria-labelledby="essentials-title">
+            <img src="images/camping_essntls_img.png" alt="Backpack, boots, and camping supplies">
+            <div class="guide-caption">
+              <h3 id="essentials-title">Camping Essentials</h3>
+              <p>
+                Learn what to pack, how to choose beginner-friendly equipment,
+                and what to consider before leaving home.
+              </p>
+            </div>
+          </a>
 
-            <p>
-              Learn what to pack, how to choose beginner-friendly equipment,
-              and what to consider before leaving home.
-            </p>
-          </div>
-
-          <div class="guide-card">
-            <a class="guide-link" href="campsite-skills.html">
-              <img
-                src="images/skills.png"
-                alt="Camper setting up a tent in the woods"
-              >
-              <h3>Campsite Skills</h3>
-            </a>
-
-            <p>
-              Discover how to set up camp, manage a campfire responsibly, and
-              stay safe outdoors.
-            </p>
-          </div>
+          <a class="guide-card" href="skills.html" aria-labelledby="skills-title">
+            <img src="images/campsite_skls_img.png" alt="Camper setting up a tent in the woods">
+            <div class="guide-caption">
+              <h3 id="skills-title">Campsite Skills</h3>
+              <p>
+                Discover how to set up camp, manage a campfire responsibly, and
+                stay safe outdoors.
+              </p>
+            </div>
+          </a>
 
         </div>
       </section>
@@ -115,8 +107,8 @@
 
       <nav aria-label="Footer navigation">
         <a href="index.html">Home</a>
-        <a href="camping-essentials.html">Camping Essentials</a>
-        <a href="campsite-skills.html">Campsite Skills</a>
+        <a href="camping_essentials.html">Camping Essentials</a>
+        <a href="skills.html">Campsite Skills</a>
       </nav>
 
       <p>&copy; 2026 CampCraft</p>
