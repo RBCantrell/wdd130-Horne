@@ -1,0 +1,36 @@
+footer {
+  padding: 25px;
+  background-color: #263F30;
+  color: #F5F1E7;
+  text-align: center;
+  border-top: 4px solid #B97842;
+}
+
+.footer-brand {
+  margin-top: 0;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+/* Stack the layout on phones and other narrow screens. */
+@media (max-width: 700px) {
+  header {
+    flex-direction: column;
+  }
+
+  main {
+    padding: 20px;
+  }
+
+  .hero img {
+    width: 100%;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  .why-camping, .guide-grid {
+    grid-template-columns: 1fr;
+  }
+}

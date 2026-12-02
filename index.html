@@ -1,18 +1,127 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <nav>
-        <div> 
-            <a href="index.html">Home</a>
-            <a href="camping_essentials.html">Camping Essentials</a>
-            <a href="campsite_skills.html">Campsite Skills</a>
-        </div>
-    </nav>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampCraft | Home</title>
+
+  <!-- Fonts and separate CSS file -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="homepage.css">
 </head>
+
 <body>
-    <p>Your adventure starts here!</p>
+  <div class="page">
+
+    <!-- Header: logo and navigation -->
+    <header>
+      <a href="index.html">
+        <img class="logo" src="images/logo.png" alt="CampCraft home">
+      </a>
+
+      <nav aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="camping-essentials.html">Camping Essentials</a>
+        <a href="campsite-skills.html">Campsite Skills</a>
+      </nav>
+    </header>
+
+    <main>
+
+      <!-- Hero image, heading, and introduction -->
+      <section class="hero">
+        <img src="images/hero.png" alt="Mountain view through an open tent">
+
+        <h1>Your Adventure Starts Here</h1>
+
+        <p>
+          Camping doesn't have to be complicated. Whether you're planning your
+          first night beneath the stars or simply want to spend more time
+          outdoors, CampCraft is here to help. Discover the equipment,
+          knowledge, and confidence you need to make your next adventure
+          unforgettable.
+        </p>
+      </section>
+
+      <!-- Camping information and photo -->
+      <section class="why-camping">
+        <div>
+          <h2>Why Go Camping?</h2>
+
+          <p>
+            Camping offers an opportunity to escape the distractions of
+            everyday life and reconnect with the natural world. From watching
+            the sunrise over the mountains to sharing stories around a
+            campfire, spending time outdoors creates experiences that are
+            difficult to find anywhere else.
+          </p>
+
+          <p>
+            Camping can also help people develop valuable skills, including
+            problem-solving, self-reliance, and outdoor awareness. Best of all,
+            you don't need expensive equipment or years of experience to get
+            started. With a little preparation and the right knowledge, almost
+            anyone can enjoy a safe and memorable camping trip.
+          </p>
+        </div>
+
+        <img src="images/camping.png" alt="Two campers relaxing beside a lake">
+      </section>
+
+      <!-- Beginner guide cards -->
+      <section class="guides">
+        <h2>Explore Our Beginner Guides</h2>
+
+        <div class="guide-grid">
+
+          <div class="guide-card">
+            <a class="guide-link" href="camping-essentials.html">
+              <img
+                src="images/essentials.png"
+                alt="Backpack, boots, and camping supplies"
+              >
+              <h3>Camping Essentials</h3>
+            </a>
+
+            <p>
+              Learn what to pack, how to choose beginner-friendly equipment,
+              and what to consider before leaving home.
+            </p>
+          </div>
+
+          <div class="guide-card">
+            <a class="guide-link" href="campsite-skills.html">
+              <img
+                src="images/skills.png"
+                alt="Camper setting up a tent in the woods"
+              >
+              <h3>Campsite Skills</h3>
+            </a>
+
+            <p>
+              Discover how to set up camp, manage a campfire responsibly, and
+              stay safe outdoors.
+            </p>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p class="footer-brand">CAMPCRAFT</p>
+
+      <nav aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="camping-essentials.html">Camping Essentials</a>
+        <a href="campsite-skills.html">Campsite Skills</a>
+      </nav>
+
+      <p>&copy; 2026 CampCraft</p>
+    </footer>
+
+  </div>
 </body>
 </html>
